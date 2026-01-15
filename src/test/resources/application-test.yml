@@ -1,0 +1,12 @@
+# App under test reads these via your KcProps(prefix=kc)
+kc:
+  base-url: ${KC_BASE_URL:http://localhost:8080}
+  realm: ${KC_REALM:demo}
+
+  password-client:
+    client-id: ${KC_PASSWORD_CLIENT_ID:app-ropc}
+    client-secret: ${KC_PASSWORD_CLIENT_SECRET:secret}
+
+  machine-client:
+    client-id: ${KC_MACHINE_CLIENT_ID:app-machine}
+    client-secret: ${KC_MACHINE_CLIENT_SECRET:secret}

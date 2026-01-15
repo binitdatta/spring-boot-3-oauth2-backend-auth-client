@@ -1,0 +1,17 @@
+server:
+  port: 9095
+
+# These bind from env vars (relaxed binding).
+kc:
+  base-url: ${KC_BASE_URL:http://localhost:8080}
+  realm: ${KC_REALM:demo}
+
+  # For ROPC (Direct Access Grants)
+  password-client:
+    client-id: ${KC_PASSWORD_CLIENT_ID:app-ropc}
+    client-secret: ${KC_PASSWORD_CLIENT_SECRET:changeme}
+
+  # For Client Credentials
+  machine-client:
+    client-id: ${KC_MACHINE_CLIENT_ID:app-machine}
+    client-secret: ${KC_MACHINE_CLIENT_SECRET:changeme}

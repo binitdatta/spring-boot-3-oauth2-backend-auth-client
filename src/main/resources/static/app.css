@@ -1,0 +1,8 @@
+/* src/main/resources/static/app.css */
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: .5rem;
+}
